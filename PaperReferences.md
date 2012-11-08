@@ -12,6 +12,8 @@ _J. Liedtke._
 **A Short Note on Cheap Fine-grained Time Measurement.**
 ACM Operating Systems Review, 30(2):92–94, Apr. 1996.
 
+See [[Mungi]] for more.
+
 ### Pegasus project papers
 
 92–3 Wide-Address Spaces — Exploring the Design Space, by Alberto Bartoli, Sape J. Mullender, and Martijn van der Valk, December 1992
