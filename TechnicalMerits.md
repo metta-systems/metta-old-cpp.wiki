@@ -10,9 +10,9 @@ Metta organizes all devices into a network, each device running Metta is called 
 
 Such a dynamic network needs constant updates of routing information, which could cause a lot of routing flood. A two layer scheme is implied - static nodes use netsukuku protocol to keep routing information up to date. Mobile nodes use combination of simpler high locality protocols with knowledge of multiple static routing nodes. Therefore, connectivity requirements are easier on mobile devices, which usually do not have enough battery power for full peer-to-peer communication all the time.
 
-AP of CAP: Eventual Consistency of data between nodes. [TODO]
+AP of CAP: Eventual Consistency of data between nodes. (TODO, @sa You can't give up partitioning in CAP)
 
-The off-site backup system’s goals are to support recovery after a disaster by keeping snapshots of file systems at other Internet sites. The system spreads the data over many sites in order to balance storage and network load. This striping also allows very large file systems to be backed up onto a set of hosts with individually limited disk space. (@sa [http://pdos.csail.mit.edu/papers/chord:cates-meng.pdf Chord])
+The off-site backup system’s goals are to support recovery after a disaster by keeping snapshots of file systems at other Internet sites. The system spreads the data over many sites in order to balance storage and network load. This striping also allows very large file systems to be backed up onto a set of hosts with individually limited disk space. (@sa [Chord](http://pdos.csail.mit.edu/papers/chord:cates-meng.pdf))
 
 #### How data security is achieved?
 
