@@ -57,3 +57,30 @@ Folder heirarchies are a thing of the past. Users tend to build complicated and 
 Associative storage works like your external memory. It's a helper to your [http://metta.exquance.com/browser/docs/features/exocortex.txt exocortex], it works even while you sleep to deepen your knowledge.
 
 This concludes the public goals section, next up will be more technical description of "how" Metta achieves these goals. Follow on to [[TechnicalMerits]].
+
+----
+
+_Excerpt from old front page - rework for Goals._
+
+Being at the center of your personal internet means being social, mobile, giving you expressive freedom.
+
+ * Multimedia
+  1. View videos created by others, without delays, without hiccups.
+  1. Listen to music and podcasts created by others, without delays, without hiccups, everywhere.
+  1. Create your own videos and music easily, without tedious setup and grinding to a halt CPUs.
+
+ * Augmented reality
+  1. Lets you create environment around you, which anybody can see. Metta helps to keep this data closer to where it is used, making augmented reality experience fast and fluid.
+
+ * Easy publishing platform
+  1. Not owned by Facebook, Twitter or any other service - you own it, you control it.
+  1. Copied redundantly over the network to provide backups.
+  1. Synchronized automatically between all your devices.
+  1. Access ranging from private to public, with easy control on who can see, edit, remix and provide feedback.
+
+ * Social
+  1. You decide whom you're talking to on the internets. You decide how open or close you are about it.
+  1. Your relation with people around you influences the information flows coming through these people - an information "sieve" if you like.
+
+ * Mobile
+  1. There are no central authorities like DNS which could limit your accessibility, Metta will run in fully peer-to-peer fashion on all mobile devices, always connected.
