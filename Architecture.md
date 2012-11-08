@@ -195,3 +195,37 @@ High-level functionality is provided by standard components and applications com
 Exocortex is your external memory and your world representation. As user application, exocortex is a coordinator of agent swarm, doing tasks on your behalf in all reaches of the internets. You can instruct agents to aggregate information from other sources into your exocortex and to publish your information to other media. This swarm implements centralised-decentralised model — whatever you want to publish is generated centrally by you, in your favourite application, in your home environment, then agents can publish, transfer, upload, and share your data across the net to blogs, video services, additional shadow storage etc. In the same manner, whatever agents find out, can be brought to one of your devices and then seamlessly synced between all your devices forming the exocortex. This way you do not have to go for the news, the news come to you. At the same time, things you create are bound to you centrally, as they are emitted from your exocortex and maintain your identity integrity — once you update something, you do not have to go out and update that bit everywhere, it is synced much like p2p networks share data.
 
 ..TBD..
+
+
+----
+
+##### Architectures notes
+
+High level arch needed: sideways design (low-level - mechanisms and high-level - policies, designed at once).
+
+Architectures are split in Mechanisms and Policies, which are further divided into mechanism-dependent and independent parts.
+
+Mechanism arch defines low level building blocks and protocols, which describe how nodes are implemented. They are not strictly enforced and may vary provided a certain degree of interoperability between nodes is achieved. One example is Managed Node (Horizon bitcode based implementation).
+
+Mechanisms:
+ - SAS (SAS is per-node, due to different AS sizes on nodes and overhead of maintaining AS sync across all nodes)
+ - Events and Sequencers (Events provide base sync mechanism)
+ - VP interface
+ - Graphics subsystem
+   * AGG
+   * blitjit
+
+Policy defines node behaviors and is a formal Metta specification - how multiple nodes interact.
+
+Policy builds in part upon mechanisms and therefore is split in two parts: system dependent lower part and independent upper part which builds upon lower part and is not mechanism-dependent.
+
+Node policy defines lower level of interoperability protocols between nodes - what data and apps should be shared, extent of fault tolerance, data storage protection decisions.
+
+Node policy includes:
+ - Storage sync
+
+UI policy dictates details of user interaction, activity profiles and how much user can be interrupted in each state.
+
+UI policy parts:
+ - Command interface (F1 or ESC)
+ - Ambient interactions
