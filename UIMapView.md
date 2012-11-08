@@ -1,4 +1,5 @@
 ### Some cartography UI ideas
+(2010, May 6 meeting)
 
 A "bird-eye" view of your computer - sections of map correspond to activities or contexts, each of which may contain a set of applications and documents used in that context. Context may lead further to deeper contexts. Circle indicates your "area of view" and you can adjust how much information you want to be able to see at once.
 
