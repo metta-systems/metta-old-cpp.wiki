@@ -1,3 +1,4 @@
+![Metta OS](https://raw.github.com/berkus/metta/master/docs/metta.png)
 ### Welcome to the Metta world
 
 My goal is to make Metta the platform for social, efficient and fun life on the internet. I call such internet egocentric, because it revolves around your needs and desires. It's not about corporations and websites, it's about your personality, you creating and sharing with your friends and colleagues.
