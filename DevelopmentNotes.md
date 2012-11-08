@@ -8,3 +8,6 @@ DWARF parser can currently find basic function symbol info based on address, but
 
 http://www.uplinq.com/pdf/TECH_Parallel_Computing_with_OpenCL_on_Qualcomm-based_Devices.pdf
 
+#### ACPI
+
+[ACPI Component Architecture](http://www.acpica.org/)
