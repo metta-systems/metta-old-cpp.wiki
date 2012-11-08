@@ -1,3 +1,17 @@
+### Papers to collect/read
+
+_P. Goyal, X. Guo, and H. M. Vin._
+**A Hierarchical CPU Scheduler For Multimedia Operations.**
+In Proc. of the Second Symp. on Operating Systems Design and Implementation, Seattle, WA, Oct. 1996. USENIX Assoc.
+
+_E. D. Jensen._
+**A Benefit Accrual Model of Real-Time.**
+In Proc. of the 10th IFAC Workshop on Distributed Computer Control Systems, Sept. 1991.
+
+_J. Liedtke._
+**A Short Note on Cheap Fine-grained Time Measurement.**
+ACM Operating Systems Review, 30(2):92–94, Apr. 1996.
+
 ### Pegasus project papers
 
 92–3 Wide-Address Spaces — Exploring the Design Space, by Alberto Bartoli, Sape J. Mullender, and Martijn van der Valk, December 1992
