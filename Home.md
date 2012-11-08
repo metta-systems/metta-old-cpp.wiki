@@ -2,7 +2,7 @@
 
 My goal is to make Metta the platform for social, efficient and fun life on the internet. I call such internet egocentric, because it revolves around your needs and desires. It's not about corporations and websites, it's about your personality, you creating and sharing with your friends and colleagues.
 
-The [wiki:Goals] page is an attempt to summarize what Metta strives to be and why this may be important to you.
+The [[Goals]] page is an attempt to summarize what Metta strives to be and why this may be important to you.
 
 Be free!
 
@@ -22,7 +22,7 @@ There's something being developed at PARC that pretty much looks like Metta's as
 
 Words of warning: It is in a very early stage of development, and not much is working yet.
 
-Please read and understand the [wiki:Architecture] description.
+Please read and understand the [[Architecture]] description.
 
 ### Sources
 
@@ -30,4 +30,5 @@ Please read and understand the [wiki:Architecture] description.
 
 ### Binaries
 
-[wiki:ReleaseNotes Available builds] - R925 released.
+
+[Available builds](ReleaseNotes) - R925 released.
