@@ -12,6 +12,10 @@ _J. Liedtke._
 **A Short Note on Cheap Fine-grained Time Measurement.**
 ACM Operating Systems Review, 30(2):92–94, Apr. 1996.
 
+_Bernabeu-Auban, J. M., Hutto, P. W., and Khalidi, Y. A._
+**The architecture of the Ra kernel.**
+Tech. Rep. GIT-ICS-87/35 (Jan.), Georgia Institute of Technology, Atlanta, GA. 1988.
+
 See [[Mungi]] for more.
 
 ### Pegasus project papers
