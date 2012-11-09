@@ -27,7 +27,7 @@ Please read and understand the [[Architecture]] description.
 
 ### Sources
 
-[Grab latest sources](https://github.com/berkus/metta/blob/master/README)
+[Grab latest sources](https://github.com/berkus/metta/blob/master/README.md)
 
 ### Binaries
 
