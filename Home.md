@@ -32,4 +32,4 @@ Please read and understand the [[Architecture]] description.
 ### Binaries
 
 
-[Available builds](ReleaseNotes) - R925 released.
+[[ReleaseNotes]] - R925 released.
