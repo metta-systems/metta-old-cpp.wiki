@@ -4,8 +4,7 @@
  - The scheduler runs in user mode.
  - The scheduler implements all actions that may change the calling thread’s state (e.g. run → blocked and blocked → ready).
  - Threads cannot block anywhere except inside the scheduler. The scheduler knows all waiting and active threads.
- - The scheduler provides synchronization via semaphores.
- - Semaphores are implemented by a pair of portals (for the P and V operations).
+ - The scheduler provides synchronization via events.
 
 ### CPU Inheritance Scheduling
 
