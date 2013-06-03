@@ -105,6 +105,7 @@ type nibble_statistics& my_ref_type;
 Local interfaces are meant to be used locally only and in general do not generate network marshaling stubs. They also allow use of "unsafe" types in the interface.
 
 **extends**
+
 'extends' is a syntax sugar only - it allows to avoid repeating the whole interface declaration if two versions only
 extend one another. The IS_A relation does not apply. Interfaces that extend other interfaces will inherit type definitions from their parent into own scope. This means that types and aliases defined in parent interface will be available in all children by default. Interface versions v1 and v2 do not have to have extends relationship. Interface extension does not imply IS_A relationship - extension is structural and scope only, also copying a list of parent interfaces methods into the current interface.
 
