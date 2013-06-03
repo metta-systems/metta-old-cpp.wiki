@@ -36,6 +36,37 @@ Principles lead to technical requirements for the OS:
  * Highly componentised and sandboxed system. When executing agents on behalf of other users it is crucial to provide data security for your own and for their data.
  * Low system management overhead. Single address space provides ways to avoid expensive data copying and most operations are performed in userspace at maximum possible speed.
 
+### Sideways architecture view
+
+Low-level - mechanisms and high-level - policies, designed at once.
+
+Architecture is split in Mechanisms and Policies. Policies are further divided into mechanism-dependent and independent parts.
+
+Mechanism arch defines low level building blocks and protocols, which describe how nodes are implemented. They are not strictly enforced and may vary provided a certain degree of interoperability between nodes is achieved. One example is Managed Node (Horizon bitcode based implementation).
+
+Mechanisms:
+ * SAS (SAS is per-node, due to different AS sizes on nodes and overhead of maintaining AS sync across all nodes)
+ * Events and Sequencers (Events provide base sync mechanism)
+ * VP interface
+ * Graphics subsystem
+   * AGG
+   * blitjit
+
+Policy defines node behaviors and is a formal Metta specification - how multiple nodes interact.
+
+Policy builds in part upon mechanisms and therefore is split in two parts: system dependent lower part and independent upper part which builds upon lower part and is not mechanism-dependent.
+
+Node policy defines lower level of interoperability protocols between nodes - what data and apps should be shared, extent of fault tolerance, data storage protection decisions.
+
+Node policy includes:
+ * Storage sync
+
+UI policy dictates details of user interaction, activity profiles and how much user can be interrupted in each state.
+
+UI policy parts:
+ * Command interface (F1 or ESC)
+ * Ambient interactions
+
 ### Implementation philosophy
 
  * The privileged-mode nucleus is as small as possible. If something can be run at user level, it is. For security and reconfigurability, the privileged part that is either globally blocking or executing with maximum permissions should be minimal.
@@ -171,12 +202,14 @@ The operations supported by interfaces are like procedure calls: they take a num
 An interface definition language is used to specify the types, exceptions and methods of an interface,
 and a run-time typesystem allows the narrowing of types and the marshaling of parameters for non-local procedure invocations.
 
+Interfaces are defined in an IDL language called Meddle, a compiler named meddler will generate proper stubs from these IDL declarations. Interface compiler is based on LLVM framework together with the rest of JIT system.
+
+#### Naming contexts
+
 A name-space scheme (based on Plan-9 contexts) allows implementations of interfaces to be published and a trader component from the TCB may be used to find component(s) exporting a particular interface type or instance.
 
 There are few restrictions on how the name space is structured. The model followed is that of [Saltzer79]:
 a name is a textual string, a binding is an association of a name with some value, and a context is a collection of bindings. Resolving a name is the process of locating the value bound to it. Name resolution requires that a context be specified. Context can bind names to other contexts, therefore providing a recursive tree-like structure.
-
-Interfaces are defined in an IDL language called Meddle, a compiler named meddler will generate proper stubs from these IDL declarations. Interface compiler is based on LLVM framework together with the rest of JIT system.
 
 #### VCPU
 
@@ -197,39 +230,3 @@ High-level functionality is provided by standard components and applications com
 #### Exocortex
 
 Exocortex is your external memory and your world representation. As user application, exocortex is a coordinator of agent swarm, doing tasks on your behalf in all reaches of the internets. You can instruct agents to aggregate information from other sources into your exocortex and to publish your information to other media. This swarm implements centralised-decentralised model — whatever you want to publish is generated centrally by you, in your favourite application, in your home environment, then agents can publish, transfer, upload, and share your data across the net to blogs, video services, additional shadow storage etc. In the same manner, whatever agents find out, can be brought to one of your devices and then seamlessly synced between all your devices forming the exocortex. This way you do not have to go for the news, the news come to you. At the same time, things you create are bound to you centrally, as they are emitted from your exocortex and maintain your identity integrity — once you update something, you do not have to go out and update that bit everywhere, it is synced much like p2p networks share data.
-
-..TBD..
-
-
-----
-
-##### Architectures notes
-
-High level arch needed: sideways design (low-level - mechanisms and high-level - policies, designed at once).
-
-Architectures are split in Mechanisms and Policies, which are further divided into mechanism-dependent and independent parts.
-
-Mechanism arch defines low level building blocks and protocols, which describe how nodes are implemented. They are not strictly enforced and may vary provided a certain degree of interoperability between nodes is achieved. One example is Managed Node (Horizon bitcode based implementation).
-
-Mechanisms:
- - SAS (SAS is per-node, due to different AS sizes on nodes and overhead of maintaining AS sync across all nodes)
- - Events and Sequencers (Events provide base sync mechanism)
- - VP interface
- - Graphics subsystem
-   * AGG
-   * blitjit
-
-Policy defines node behaviors and is a formal Metta specification - how multiple nodes interact.
-
-Policy builds in part upon mechanisms and therefore is split in two parts: system dependent lower part and independent upper part which builds upon lower part and is not mechanism-dependent.
-
-Node policy defines lower level of interoperability protocols between nodes - what data and apps should be shared, extent of fault tolerance, data storage protection decisions.
-
-Node policy includes:
- - Storage sync
-
-UI policy dictates details of user interaction, activity profiles and how much user can be interrupted in each state.
-
-UI policy parts:
- - Command interface (F1 or ESC)
- - Ambient interactions
