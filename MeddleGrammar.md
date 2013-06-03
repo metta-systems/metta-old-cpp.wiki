@@ -110,9 +110,9 @@ Local interfaces are meant to be used locally only and in general do not generat
 extend one another. The IS_A relation does not apply. Interfaces that extend other interfaces will inherit type definitions from their parent into own scope. This means that types and aliases defined in parent interface will be available in all children by default. Interface versions v1 and v2 do not have to have extends relationship. Interface extension does not imply IS_A relationship - extension is structural and scope only, also copying a list of parent interfaces methods into the current interface.
 
 ```c
-module = intf+ ;
-intf = ["local"] "interface" ID ["extends" ID] "{" body "}" ;
-body = { exception | typedef | method } ;
+module = intf+
+intf = ["local"] "interface" ID ["extends" ID] "{" body "}"
+body = (exception | typedef | method)+
 ```
 
 ### Exceptions ###
