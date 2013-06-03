@@ -54,7 +54,7 @@ Metta provides you with fully associative storage. Agents running in background 
 
 Folder heirarchies are a thing of the past. Users tend to build complicated and difficult to manage file systems, or alternatively drop all of their files into a single folder, usually Desktop. Instead of relying on the user to build a structure for organising their own data why don't we allow the computer to use information already present, and information supplied by the user to organise data.
 
-Associative storage works like your external memory. It's a helper to your [http://metta.exquance.com/browser/docs/features/exocortex.txt exocortex], it works even while you sleep to deepen your knowledge.
+Associative storage works like your external memory. It's a helper to your [exocortex](https://github.com/berkus/metta/blob/develop/docs/features/exocortex.txt), it works even while you sleep to deepen your knowledge.
 
 This concludes the public goals section, next up will be more technical description of "how" Metta achieves these goals. Follow on to [[TechnicalMerits]].
 
