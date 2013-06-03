@@ -1,13 +1,3 @@
-### Migrating Threads
-
-  * `kern__thread_create` creates a thread in nester address space, inits thread stack to point to in-kernel thread booter. Activation is not created until first thread's upcall. Thread is added to runnable queue.
-
-  * when scheduler donates cpu time to newly created thread, a new activation is created and thread boot upcalls into target space's thread entrypoint.
-
-  * whenever thread returns from the entrypoint, it is about to exit – all resources are cleaned up, activations terminated and thread destroys itself. (same as calling `kern__thread_destroy`)
-
-For modern OS a for-free thread distributability is crucial (@sa Alpha kernel).
-
 #### Threads / Activations [migrating threads model]
 
 Migrating threads implementation. Threads start living in kernel and make excursions to user tasks and above.
@@ -35,14 +25,6 @@ process-fully-preemptible model is good for low-latency desktop.
 interrupt-partially-preemptible shall be fine for embedded/memory constrained devices and appliances.
 
 > For example, Mach’s average per-thread kernel memory overhead was reduced by 85% when the kernel was changed to use a partial interrupt model [10, 11].
-
-#### Memory
-
-sigma0 allocator, L4 style  + userspace suballocators and pagers on top, Fluke style.
-
-Процесс в Mach - это, в первую очередь, адресное пространство и набор нитей, которые выполняются в этом адресном пространстве. Таким образом, выполнение связано с нитями, а процессы являются пассивными объектами и служат для сбора всех ресурсов, использующихся группой взаимосвязанных нитей, в удобные контейнеры. 
-
-process (task) - called "space" in L4
 
 ### Passive vs Active object model
 **[passive.pdf]**
