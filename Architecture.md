@@ -12,7 +12,9 @@ Metta's flexibility comes from transparent resource manipulation and transparent
 
 ### Metta architecture description
 
-Metta is an exocortex OS: it is your external memory and social interaction agent. This is the primary task aside from the additional multimedia and mobile assistant abilities. As an exocortex, OS's task is to provide means and ends to sharing and gathering relevant information for you.
+Metta is an exocortex OS: it is your external memory and social interaction agent. This is the primary task aside from the additional multimedia and mobile assistant abilities. Some exploration of this task is carried out in a peer [project MettaNode](https://github.com/berkus/mettanode).
+
+As an exocortex, operating system's task is to provide means and ends to sharing and gathering relevant information for you.
 
 As an information gathering assistant the OS must support receiving, filtering, classifying and presenting relevant information in a suitable form.
 
@@ -41,10 +43,10 @@ Principles lead to technical requirements for the OS:
  * Flexible selective interposition on common services.
      Allows system to be more flexible without significantly duplicating effort (e.g. methods of the interface can be extended without touching the original implementation).
  * Multiple tasks efficiently operating on multimedia data in realtime without sacrificing system interactivity or throughput.
-     ('''Reduce QoS crosstalk and provide certain QoS guarantees to applications.''')
+     > Reduce QoS crosstalk and provide certain QoS guarantees to applications.
      QoS concerns are important in time of cloud and swarm computing, where agents migrate between nodes. Nodes should be able to handle incoming 'information' pressure, be it data or executable programs. QoS quotas should be possible to enforce by some controlling entities, so as to keep node from being overthrown by a malicious or invalid agent.
  * Protection of data between tasks (because of use of untrusted code from the Internet for carrying out some tasks). Isolation of tasks or whole task groups into a sandboxed environment.
-     ('''System is constructed from fine-grained unprivileged components, connected using interfaces.''')
+     > System is constructed from fine-grained unprivileged components, connected using interfaces.
      Sandboxing is important for isolating untrusted code. Selective interposition on interfaces also helps this by providing detached implementations of interfaces inside sandbox.
  * Trusted Computing Base components should provide mechanisms, not policies. Policies can be specified on higher levels.
      Mobile system should be easily reconfigurable, therefore only higher levels can decide what are the policies in every specific case and reconfigure itself to adopt to the environment.
