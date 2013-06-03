@@ -70,6 +70,8 @@ Domain may be part of more than one protection domains. This allows easy sharing
 
 Implementation detail: on x86, for efficiency there is only one page directory and access rights for the memory frame correspond to global stretch access rights. Once the domain is activated and tries to perform operation not allowed by the global rights, it will fault and the fault handler will then check, if protection domain has more rights actually, in this case the page directory will be updated with new rights and the stretch these frames belong to will be added to a "altered stretches" list for the domain.
 
+##### Stretches
+
 Any domain may request a stretch from a stretch allocator, specifying the desired size and (optionally) a starting address and attributes. Should the request be successful, a new stretch will be created and returned to the caller. The caller is now the owner of the stretch. The starting address and length of the returned stretch may then be queried; these will always be a multiple of the machine's page size. The stretch is a part of protection domain.
 
 Memory protection operations are carried out by the application through the stretch interface. This talks directly to the low-level translation system via simple system calls; it is not necessary to communicate with the system domain. Protection can be carried out in this way due to the protection model chosen which includes explicit rights for "change permissions" operations. A light-weight validation process checks if the caller is authorised to perform an operation.
@@ -81,14 +83,16 @@ Protection is carried out at stretch granularity -- every protection domain prov
 
 The accessibility of a stretch is determined by a combination of two things: the permissions for the stretch in the current protection domain and the global permissions of the stretch. The global permissions specify a minimum level of access that all domains share.
 
+##### Translation system
+
 The translation system deals with inserting, retrieving or deleting mappings between virtual and physical addresses. As such it may be considered an interface to a table of information held about these mappings; the actual mapping will typically be performed as necessary by whatever memory management hardware or software is present.
 
 The translation system is divided into two parts: a high-level management module, and the low-level trap handlers and system calls. The high-level part is private to the system domain, and handles the following:
 
- * Bootstrapping the MMU (in hardware or software), and setting up initial mappings.
- * Adding, modifying or deleting ranges of virtual addresses, and performing the associated page table management.
- * Creating and deleting protection domains.
- * Initialising and partly maintaining the RamTab; this is a simple data structure maintaining information about the current use of frames of main memory.
+ * Bootstrapping the MMU (in hardware or software), and setting up initial mappings,
+ * Adding, modifying or deleting ranges of virtual addresses, and performing the associated page table management,
+ * Creating and deleting protection domains,
+ * Initialising and partly maintaining the RamTab; this is a simple data structure that maintains information about the current use of frames of main memory.
 
 The high-level translation system is used by both the stretch allocator and the frames allocator.
 The stretch allocator uses it to setup initial entries in the page table for stretches it has created,
