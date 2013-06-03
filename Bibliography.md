@@ -40,7 +40,9 @@ _J. Liedtke._
 **A basis for huge fine-grained address spaces and user level mapping.**
 In Proceedings of the 7th European Conference on Object Oriented Programming (ECOOP) Workshop on Granularity of Objects in Distributed Systems (GODS'93), Kaiserslautern, Germany, July 1993. **[Lie93]**
 
- * **[Lie96b]** J. Liedtke. On the Realization Of Huge Sparsely-Occupied and Fine-Grained Address Spaces. Oldenbourg, Munich, Germany, 1996.
+_J. Liedtke._
+**On the Realization Of Huge Sparsely-Occupied and Fine-Grained Address Spaces.**
+Oldenbourg, Munich, Germany, 1996. **[Lie96b]**
 
 _A. Lindstrom, J. Rosenberg, and A. Dearle._
 **The grand unified theory of address spaces.**
