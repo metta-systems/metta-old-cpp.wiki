@@ -59,3 +59,5 @@ TRACE flag - set when file is a trace, that is, no actual data is associated wit
 Example: software project. Source files are tagged with PROJECT(_RELATION)=myproj,PROJECT_FILETYPE=source.
 Adding file to project is as easy as adding these two attribs, however user should be free from doing this manually.
 Need to scope attribute namespaces, dev/project and business/project are not quite the same types of projects - a non-hierarchical namespaces on attributes themselves? Seems to be getting complicated.
+
+A naming context style attributes, serialized to disk? Needs efficient lookup in huge context graphs...
