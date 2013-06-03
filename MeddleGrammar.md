@@ -45,7 +45,7 @@ Types used from another interface have to be fully qualified, unless they are in
 
 **sequence**
 
-Sequence defines a class consisting of arbitrary number of items with given type, they can be accessed as a vector, starting from index 0. You can query sequence length, add or remove arbitrary items.
+Sequence defines a class consisting of arbitrary number of items with given type, they can be accessed as a vector, starting from index 0. You can query sequence length, append, insert or remove arbitrary items.
 ```c
 sequence<octet> binary;
 ```
