@@ -79,7 +79,7 @@ record nibble_statistics {
 
 Choice is a selection of one type of many. It is based on an existing enumeration type and uses it to switch between available options.
 ```c
-choice pick_one on selector {
+choice pick_one on selector { # see enum selector above
     first  => int32,
     second => card32
 }
