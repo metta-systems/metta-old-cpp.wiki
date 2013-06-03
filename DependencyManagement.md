@@ -16,6 +16,7 @@ wrt CORBA trader - corba is by itself too heavyweight and inflexible to be an ag
 > Our reﬂective ORB is an extension of TAO [25], a CORBA-compliant ORB that optimizes inter-object communication by using different protocols depending on the location of the objects. Calls to co-located servers can be as fast as virtual method calls on a C++ object. The general impression that CORBA was too large and slow corresponds to ﬁrst-generation brokers. Recent performance measurements [20] suggest that contemporary CORBA implementations are efﬁcient and that even faster implementations will appear.
 
 2K minimal configurable system:
+http://choices.cs.uiuc.edu/2K sources
 
 > In contrast to existing systems where a large number of unused modules are carried along with the basic system installation, we base the 2K operating system on a “what you need is what you get” (WYNIWYG) model. The system configures itself automatically and loads the minimum set of components required to execute user applications efficiently. The system downloads components from the network and only a small subset of system services is needed to bootstrap a node.
 > We achieve this by reifying the hardware and software prerequisites for each loadable component. As mentioned earlier, the operating system uses this information to make sure that all the basic services that a component requires are available before the component is loaded. In addition, a distributed resource manager uses the specifications of the component hardware require ments to decide in which machine to load the component and also to perform admission control and resource reservation.
@@ -24,15 +25,15 @@ http://choices.cs.uiuc.edu/2K/DynamicConfiguration
 
 > Each entity has a network-wide identity, a network-wide proﬁle, and dependencies upon other network entities. When a particular service is instantiated, the entities that constitute that service are assembled.
 
-Metrics for QoS aware management: lifetime expectancy (short, long, forever), latency (LAN/WAN/satellite link etc) - no point to launch short lifetime processes over a high latency link for example.
+Metrics for QoS aware management: 
+ * lifetime expectancy - short, long, forever
+ * latency (LAN/WAN/satellite link etc) - no point to launch short lifetime processes over a high latency link for example.
 
 [25]dynamicTAO
 
 [23]LegORB
 
 Off++
-
-http://choices.cs.uiuc.edu/2K sources
 
 Trader requests:
  * identification (TAG=OMOS TAG=Blueprints NAME=FilesystemServer)
@@ -52,6 +53,8 @@ A unique aspect of MMLite is its focus on support for transparently replacing co
 **[specomos.ps]**
 
 > [...] OMOS, a fully programmable linker/loader and persistent server, that fills the roles taken by the linker, loader, shared library support, and exec operating system service in a traditionally structured system[20, 19, 18]. OMOS also provides the means to construct programs that are specialized to their expected operational conditions. This is done in two ways: by inferring operational characteristics from the symbolic names found in modules, or absent from them (implicit disclosure), and by explicit disclosure through annotations. OMOS provides a mechanism to annotate program components, and to examine and respond to those annotations. Through this mechanism OMOS provides a simple way to negotiate an appropriate implementation, without adulterating or complicating module interfaces.
+
+Formal modularity model:
 
 > formal model described in the Jigsaw language[1, 2], that provides a basis for relating modularity and inheritance.
 
