@@ -13,6 +13,9 @@ B. Gowing and V. Cahill, “Meta-Object Protocols for C++: The Iguana Approach,�
  * Instead of simply "naming" server use a "trader". Naming server is able to locate service by name only, trader can do the same but can also support sets of arbitrary constraints, which is desired when creating configurable distributed systems. (@sa [ANSA trader constraint language](http://b23.ru/s5nb))
 
 wrt CORBA trader - corba is by itself too heavyweight and inflexible to be an agile base for software construction. Better use reality-based simplifications of CORBA architectural concepts, for example KDE's KTrader.
+> Our reﬂective ORB is an extension of TAO [25], a CORBA-compliant ORB that optimizes inter-object communication by using different protocols depending on the location of the objects. Calls to co-located servers can be as fast as virtual method calls on a C++ object. The general impression that CORBA was too large and slow corresponds to ﬁrst-generation brokers. Recent performance measurements [20] suggest that contemporary CORBA implementations are efﬁcient and that even faster implementations will appear.
+
+
 
 > In contrast to existing systems where a large number of unused modules are carried along with the basic system installation, we base the 2K operating system on a “what you need is what you get” (WYNIWYG) model. The system configures itself automatically and loads the minimum set of components required to execute user applications efficiently. The system downloads components from the network and only a small subset of system services is needed to bootstrap a node.
 > We achieve this by reifying the hardware and software prerequisites for each loadable component. As mentioned earlier, the operating system uses this information to make sure that all the basic services that a component requires are available before the component is loaded. In addition, a distributed resource manager uses the specifications of the component hardware require ments to decide in which machine to load the component and also to perform admission control and resource reservation.
@@ -26,8 +29,6 @@ Metrics for QoS aware management: lifetime expectancy (short, long, forever), la
 [25]dynamicTAO
 
 [23]LegORB
-
-> Our reﬂective ORB is an extension of TAO [25], a CORBA-compliant ORB that optimizes inter-object communication by using different protocols depending on the location of the objects. Calls to co-located servers can be as fast as virtual method calls on a C++ object. The general impression that CORBA was too large and slow corresponds to ﬁrst-generation brokers. Recent performance measurements [20] suggest that contemporary CORBA implementations are efﬁcient and that even faster implementations will appear.
 
 Off++
 
