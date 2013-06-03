@@ -22,13 +22,13 @@ With Metta it's fun to carry out your activities. Metta doesn't get in the way. 
 
 Your information flows should become more organized and filtered. Information pressure is higher and higher every day and finding interesting bits and pieces becomes more and more exhausting. Metta's agents, filters and social recommendations will address finding things that actually interest you without spending too much time googling. Relevant data will be mined for you and presented the very moment you need it.
 
-Metta will let you focus on things you do as deep as you want to - from a cheerful website skimming and chatting and whatnot to a very focused research work with no distractions. It helps you to do it by creating "managed distractions" called "contexts" or "modalities". In a given context, you arrange things how you like them and the system will remember it. You could give context a name if you want, so it is easy to recall later.
+Metta will let you focus on things you do as deep as you want to - from a cheerful website skimming and chatting and whatnot to a very focused research work with no distractions. It helps you to do it by creating "managed distractions" called "contexts" or "modalities". In a given context, you arrange things how you like them and the system will remember it. You could give context a name if you want, so it is easy to recall it later.
 
 You only need to have your work done, talk to your family and find yourself some good reading and entertainment, not necessarily on the net. You want your handheld and house devices to be a friendly, helping utilities. This is "what" Metta strives to achieve.
 
 ### The "how".
 
-Central to your workflow are modalities, or contexts. We'll call your current context the "focus context" or simply your focus.
+Central to your workflow are modalities, or contexts. We'll call your current context the "focus context" or simply your focus. Managing the foci efficiently is what makes Metta worthwhile.
 
 #### How are contexts created?
 
