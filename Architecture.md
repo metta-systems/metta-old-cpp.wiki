@@ -38,20 +38,18 @@ Principles lead to technical requirements for the OS:
 
 ### Implementation philosophy
 
- * The privileged-mode nucleus is as small as possible. If something can be run at user level, it is.
-     For security and reconfigurability, the privileged part that is either globally blocking or executing with maximum permissions should be minimal.
- * Flexible selective interposition on common services.
-     Allows system to be more flexible without significantly duplicating effort (e.g. methods of the interface can be extended without touching the original implementation).
- * Multiple tasks efficiently operating on multimedia data in realtime without sacrificing system interactivity or throughput.
-     > Reduce QoS crosstalk and provide certain QoS guarantees to applications.
-     QoS concerns are important in time of cloud and swarm computing, where agents migrate between nodes. Nodes should be able to handle incoming 'information' pressure, be it data or executable programs. QoS quotas should be possible to enforce by some controlling entities, so as to keep node from being overthrown by a malicious or invalid agent.
- * Protection of data between tasks (because of use of untrusted code from the Internet for carrying out some tasks). Isolation of tasks or whole task groups into a sandboxed environment.
-     > System is constructed from fine-grained unprivileged components, connected using interfaces.
-     Sandboxing is important for isolating untrusted code. Selective interposition on interfaces also helps this by providing detached implementations of interfaces inside sandbox.
- * Trusted Computing Base components should provide mechanisms, not policies. Policies can be specified on higher levels.
-     Mobile system should be easily reconfigurable, therefore only higher levels can decide what are the policies in every specific case and reconfigure itself to adopt to the environment.
- * Use JIT liberally, optimizing just in time, on the spot.
-     Relieve programmer from burden.
+ * The privileged-mode nucleus is as small as possible. If something can be run at user level, it is. For security and reconfigurability, the privileged part that is either globally blocking or executing with maximum permissions should be minimal.
+ * Flexible selective interposition on common services. Allows system to be more flexible without significantly duplicating effort (e.g. methods of the interface can be extended without touching the original implementation).
+ * Multiple tasks efficiently operating on multimedia data in realtime without sacrificing system interactivity or throughput. QoS concerns are important in time of cloud and swarm computing, where agents migrate between nodes. Nodes should be able to handle incoming 'information' pressure, be it data or executable programs. QoS quotas should be possible to enforce by some controlling entities, so as to keep node from being overthrown by a malicious or invalid agent.
+
+> Reduce QoS crosstalk and provide certain QoS guarantees to applications.
+
+ * Protection of data between tasks (because of use of untrusted code from the Internet for carrying out some tasks). Isolation of tasks or whole task groups into a sandboxed environment. Sandboxing is important for isolating untrusted code. Selective interposition on interfaces also helps this by providing detached implementations of interfaces inside sandbox.
+
+> System is constructed from fine-grained unprivileged components, connected using interfaces.
+
+ * Trusted Computing Base components should provide mechanisms, not policies. Policies can be specified on higher levels. Mobile system should be easily reconfigurable, therefore only higher levels can decide what are the policies in every specific case and reconfigure itself to adopt to the environment.
+ * Use JIT liberally, optimizing just in time, on the spot. Relieve programmer from the burden.
 
 ### General architecture
 
@@ -79,7 +77,7 @@ Memory protection operations are carried out by the application through the stre
 It is also necessary that the frame which is being used for mapping (or which is being unmapped) is validated.
 This involves ensuring that the calling domain owns the frame, and that the frame is not currently mapped or nailed. These conditions are checked by using the RamTab, which is a simple enough structure to be used by low-level code.
 
-Protection is carried out at stretch granularity -- every protection domain provides a mapping from the set of valid stretches to a subset of read, write, execute, meta . A domain which holds the meta right is authorised to modify protections and mappings on the relevant stretch. Domain may grant read/write/execute to another domain, if needed.
+Protection is carried out at stretch granularity -- every protection domain provides a mapping from the set of valid stretches to a subset of read, write, execute, meta. A domain which holds the meta right is authorised to modify protections and mappings on the relevant stretch. Domain may grant read/write/execute to another domain, if needed. Meta is only available to the owner and can be passed to one domain at a time only.
 
 The accessibility of a stretch is determined by a combination of two things: the permissions for the stretch in the current protection domain and the global permissions of the stretch. The global permissions specify a minimum level of access that all domains share.
 
