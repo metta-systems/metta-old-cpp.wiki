@@ -14,46 +14,6 @@ http://www.uplinq.com/pdf/TECH_Parallel_Computing_with_OpenCL_on_Qualcomm-based_
 
 #### Development tasks
 
-This is a bunch of largely unsorted things that I need to address at some point in time.
-(@todo Move to TODO file in master)
-
-  * PCI bus enumeration ([x] enumeration works, not optimal)
-    * assigning PCI irqs and handlers
-  * APIC
-  * IO APIC
-  * x2APIC
-  * syscall/sysret, sysenter/sysexit in addition to current "int 99"
-  * Device driver infra
-  * [NE2k driver](http://git.tyndur.org/?p=cdi.git;a=tree;f=ne2k;h=b603aa3121820c8c37a508c9ed9dcafccdff1b1c;hb=HEAD)
-  * SMP - may require serious redesign
-  * NUMA-style CPU addressing
-  * PC keyboard driver
-  * USB bus
-  * Simple [Bochs Graphics Adapter](http://wiki.osdev.org/BGA)
-  * [Intel GMA driver](http://www.x.org/docs/intel/) :o
-  * ARM port
-  * Hosted port
-
-To actually excercise what infra is needed at what levels, follow this simple way:
-  * Scan pcibus
-    * This needs access interface
-  * Find netdev
-  * Start netdev driver
-    * needs irq assignment
-    * needs irq handler installation
-  * Send and receive packets
-    * needs io fbufs
-    * needs synchro events
-    * needs client QoS
-  * Use ipv6 packets
-    * needs network stacking/layering
-
-Another realistic scenario more on the HID side:
-  * make a simple cli: type in an arcname and it will try to look it up and print out formatted according to the type
-    * this needs events, contexts etc all running...
-  * needs keyboard HID driver (PS2 or USB)
-    * for USB a huge pile of protocol handling must be implemented
-
 #### Security System ideas
 
  * No separate root user. An "admin" role instead which can be given to users who need to administrate computer.
