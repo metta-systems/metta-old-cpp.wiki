@@ -1,3 +1,4 @@
+**Note: this is largely irrelevant now**
 
 **madist-vs-local.ps:**
 all threads/mappings etc are owned by processes - ?how does this stack against thread migration model, if possible (@sa thread-migrate)
