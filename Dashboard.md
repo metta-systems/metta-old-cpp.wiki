@@ -3,8 +3,12 @@ This page gathers build and test information about various Metta and MettaNode c
 Travis-CI
 =========
 
-support [![Build Status](https://travis-ci.org/berkus/libsupport.png?branch=develop)](https://travis-ci.org/berkus/libsupport)
+[![Build Status](https://travis-ci.org/berkus/libsupport.png?branch=develop)](https://travis-ci.org/berkus/libsupport) support
 
-krypto [![Build Status](https://travis-ci.org/berkus/libkrypto.png?branch=develop)](https://travis-ci.org/berkus/libkrypto)
+[![Build Status](https://travis-ci.org/berkus/libkrypto.png?branch=develop)](https://travis-ci.org/berkus/libkrypto) krypto
 
-ssu/routing [![Build Status](https://travis-ci.org/berkus/libssu.png?branch=develop)](https://travis-ci.org/berkus/libssu)
+[![Build Status](https://travis-ci.org/berkus/libssu.png?branch=develop)](https://travis-ci.org/berkus/libssu) ssu/routing
+
+[![Build Status](https://travis-ci.org/berkus/mettanode.png)](https://travis-ci.org/berkus/mettanode) mettanode
+
+[![Build Status](https://travis-ci.org/berkus/metta.png?branch=master)](https://travis-ci.org/berkus/metta) metta
