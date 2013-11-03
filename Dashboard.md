@@ -7,7 +7,11 @@ Travis-CI
 
 [![Build Status](https://travis-ci.org/berkus/libkrypto.png?branch=develop)](https://travis-ci.org/berkus/libkrypto) krypto
 
-[![Build Status](https://travis-ci.org/berkus/libssu.png?branch=develop)](https://travis-ci.org/berkus/libssu) ssu/routing
+[![Build Status](https://travis-ci.org/berkus/libssu.png?branch=develop)](https://travis-ci.org/berkus/libssu) ssu
+
+[![Build Status](https://travis-ci.org/berkus/librouting.png?branch=master)](https://travis-ci.org/berkus/librouting) routing
+
+[![Build Status](https://travis-ci.org/berkus/libnat.png?branch=master)](https://travis-ci.org/berkus/libnat) nat
 
 [![Build Status](https://travis-ci.org/berkus/mettanode.png)](https://travis-ci.org/berkus/mettanode) mettanode
 
