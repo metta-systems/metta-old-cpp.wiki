@@ -10,7 +10,7 @@ Distributed across many nodes, resilient to server failures, agencies peeking, u
 
 We are working on a technology stack, enabling re-decentralisation of the Internet. We build humane, adaptive and affective computing environment. Yours, again.
 
-We call it metta. 
+We call it Metta. 
 
 ### Circles of Trust and Attention
 
@@ -20,7 +20,7 @@ There's so much noise in the world, we're broke on our attention. We have none l
 
 We gave all our trust (and then some) to the wrong people. We are now locked in a status quo with most private parts of our lives used for profit, to maximise shareholders returns - or worse. 
 
-Big fish with long tails of our content in behemoth datacenters.   Suggested pages, products, places and friends. 
+Big fish with long tails of our content in behemoth datacenters. Suggested pages, products, places and friends. 
 
 Living a suggested life.
 
@@ -31,13 +31,13 @@ You still can be what you choose to be.
 Egocentric internet is not technically worse to what we have now - and the upsides are huge:
 
 - No realistic way to impose data lock-in on you.
-- Highly complicated personal data centralisation (for monetization, analysis, targeting).
-- Extremely complicated censorship, control over your free speech
+- Nigh impossible personal data centralisation (for monetization, analysis, targeting).
+- Extremely complicated censorship, control over your free speech.
 - Pseudonymous-friendly environment.
 - No administration, no policies - boiling soup of ideas and
 possibilities, fully autonomous small "clubs of interest" bubbles, with their own rules and self-governance.
 
-(more here)
+Built on top of conventional Internet, building from within it, Metta strives to build The Net of the future.
 
 ### Join MettaNode development
 
