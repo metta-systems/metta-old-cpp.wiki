@@ -45,4 +45,4 @@ It won't get any better - unless we work it to be. You can observe the trend, th
 
 MettaNode works right now. 
 
-Join us on github. Bring in your ideas and thoughts, help us re-decentralise the internet, take our data back, limit all forms of control by design.
+Join us on github. Bring in your ideas and thoughts, help us re-decentralise the internet, take our data back, break out from all forms of control by design. Be free!
