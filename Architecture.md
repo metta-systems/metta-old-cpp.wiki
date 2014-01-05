@@ -249,7 +249,9 @@ So builds the recommendation network.
 ##### Contexts
 
 http://www.remem.org/ The Remembrance Agent - Context data miner.
+
 http://en.wikipedia.org/wiki/Memex - Associative trails
+
 
 Contexts - the kind of activity you have at your computer. For example, a Chat context would definitely enable all popups and sounds and open multiple chat windows and have a browser preloaded in case
 your peers share some links.
