@@ -3,7 +3,7 @@ This page gathers build and test information about various Metta and MettaNode c
 Travis-CI
 =========
 
-[![Build Status](https://travis-ci.org/berkus/libsupport.png?branch=develop)](https://travis-ci.org/berkus/libsupport) support
+[![Build Status](https://travis-ci.org/berkus/libarsenal.png?branch=develop)](https://travis-ci.org/berkus/libarsenal) arsenal
 
 [![Build Status](https://travis-ci.org/berkus/libkrypto.png?branch=develop)](https://travis-ci.org/berkus/libkrypto) krypto
 
