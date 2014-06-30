@@ -16,3 +16,5 @@ Travis-CI
 [![Build Status](https://travis-ci.org/berkus/mettanode.png)](https://travis-ci.org/berkus/mettanode) mettanode
 
 [![Build Status](https://travis-ci.org/berkus/metta.png?branch=master)](https://travis-ci.org/berkus/metta) metta
+
+[![Build Status](https://travis-ci.org/berkus/opus.svg?branch=master)](https://travis-ci.org/berkus/opus) opus
