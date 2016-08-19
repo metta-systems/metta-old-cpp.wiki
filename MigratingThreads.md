@@ -112,7 +112,7 @@ thread migrations to other nodes researched in depth in Alpha [11]
 
 [11] Raymond K. Clark, E. Douglas Jensen, and Franklin D. Reynolds. An architectural overview of the Alpha real-time distributed kernel. In Proc. of the USENIX Workshop on Micro-kernels and Other Kernel Architectures, pages 127-146, Seattle, WA, April 1992. **[AlphaRtDistributedKernel.pdf]**
 
-![what is wrong with threads](http://public.yahoo.com/bfrance/radwin/talks/yapache-oscon2006_files/Slide0015.gif)
+![what is wrong with threads](http://www.radwin.org/michael/talks/yapache-oscon2006.pdf)
 
  * [protothreads](http://protothread.wiki.sourceforge.net/)
  * above kernel threads a userspace scheduling system like Grand Central Dispatch/Dryad can be used.
