@@ -85,7 +85,7 @@ Technical report TCU/SARC/1993/1, Systems Architecture Research Centre, City Uni
 ### Referenced papers
 
 _Thomas E. Anderson, Brian N. Bershad, Edward D. Lazowska, and Henry M. Levy._
-**Scheduler activations: Effective kernel support for the user- level management of parallelism.**
+**Scheduler activations: Effective kernel support for the user-level management of parallelism.**
 ACM Transactions on Computer Systems, 10(1):53–79, February 1992.
 
 _David L. Tennenhouse._
