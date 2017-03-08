@@ -12,7 +12,7 @@ Metta's flexibility comes from transparent resource manipulation and transparent
 
 ### Metta architecture description
 
-Metta is an exocortex OS: it is your external memory and social interaction agent. This is the primary task aside from the additional multimedia and mobile assistant abilities. Some exploration of this task is carried out in a peer [project MettaNode](https://github.com/berkus/mettanode).
+Metta is an exocortex OS: it is your external memory and social interaction agent. This is the primary task aside from the additional multimedia and mobile assistant abilities. Some exploration of this task is carried out in a peer [project Uvvy](https://github.com/atta-metta/uvvy).
 
 As an exocortex, operating system's task is to provide means and ends to sharing and gathering relevant information for you.
 
