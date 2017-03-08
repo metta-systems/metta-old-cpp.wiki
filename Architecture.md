@@ -6,7 +6,7 @@ Metta's purpose is to be easily deployable over a range of mobile and home devic
 
 Metta's flexibility comes from transparent resource manipulation and transparently distributing computing tasks between nodes on the network, while maintaining data integrity and privacy. And within single computer Metta allows users to use simple, «getting things done» interfaces.
 
-![social network](http://img.skitch.com/20100708-j92kr622f25fuduaf9m741kcbc.png)
+![social network](images/social_network.png)
 
 (from the [presentation](http://www.slideshare.net/padday/the-real-life-social-network-v2))
 
