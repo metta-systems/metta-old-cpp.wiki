@@ -1,9 +1,9 @@
-![Metta OS](https://raw.github.com/berkus/metta/master/docs/metta.png)
-### Welcome to the Metta world
+![Mettā OS](https://raw.github.com/berkus/metta/master/docs/metta.png)
+### Welcome to the Mettā world
 
-My goal is to make Metta the platform for social, efficient and fun life on the internet. I call such internet egocentric, because it revolves around your needs and desires. It's not about corporations and websites, it's about your personality, you creating and sharing with your friends and colleagues.
+My goal is to make Mettā the platform for social, efficient and fun life on the internet. I call such internet egocentric, because it revolves around your needs and desires. It's not about corporations and websites, it's about your personality, you creating and sharing with your friends and colleagues.
 
-The [[Goals]] page is an attempt to summarize what Metta strives to be and why this may be important to you.
+The [[Goals]] page is an attempt to summarize what Mettā strives to be and why this may be important to you.
 
 Be free!
 
@@ -15,7 +15,7 @@ Source code has moved to [GitHub](http://github.com/berkus/metta). Now it's easi
 
 [Hackpad Discussions](https://hackpad.com/ep/group/2J0q2AqcjannguFKniXmYy) mostly in Russian.
 
-There's something being developed at PARC that pretty much looks like Metta's assocfs: [Content-Centric Network](http://www.xconomy.com/san-francisco/2012/08/07/the-next-internet-inside-parcs-vision-of-content-centric-networking/?single_page=true).
+There's something being developed at PARC that pretty much looks like Mettā's assocfs: [Content-Centric Network](http://www.xconomy.com/san-francisco/2012/08/07/the-next-internet-inside-parcs-vision-of-content-centric-networking/?single_page=true).
 
 ----
 
