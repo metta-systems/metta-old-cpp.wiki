@@ -5,7 +5,7 @@ My goal is to make Mettā the platform for social, efficient and fun life on the
 
 The [[Goals]] page is an attempt to summarize what Mettā strives to be and why this may be important to you.
 
-This research is dedicated to [Bryan A. Ford](twitter.com/brynosaurus).
+This research is dedicated to [Bryan A. Ford](http://bford.info).
 
 Be free!
 
