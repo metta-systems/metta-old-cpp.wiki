@@ -34,3 +34,11 @@ Good names are important! Already used names are in **bold**.
 Buildsystem:
  * Olrun (One Knowing Ale Rune, a valkyrie)
  * Yggdrasil - the world tree
+
+-- @todo organize --
+
+amines — little agents that bind social services to exocortex.
+Mettamphetamine - main driver
+Dopplamine - doppler binding
+Twittamine - twitter binding etc
+Tryptamine - googlewave binding? :D

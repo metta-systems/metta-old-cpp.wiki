@@ -292,13 +292,6 @@ relations between them and other entities. Metta helps manage these graphs with 
 
 -- @todo organize --
 
-amines — little agents that bind social services to exocortex.
-Mettamphetamine - main driver
-Dopplamine - doppler binding
-Twittamine - twitter binding etc
-Tryptamine - googlewave binding? :D
-
-
 Xanadu 17 rules:
 * Every Xanadu server is uniquely and securely identified.
 * Every Xanadu server can be operated independently or in a network.
