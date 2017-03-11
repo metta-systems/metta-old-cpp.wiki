@@ -13,6 +13,7 @@
  * Kernel ''dispatcher'' manages threads, events and CPU donation without making any scheduling policy decisions.
 
 #### The Dispatcher
+
  * Implements thread sleep, wakeup, schedule, etc.
  * Runs in context of currently running thread.
  * Has no notion of thread priority, CPU usage, clocks or timers.
@@ -22,7 +23,7 @@
 
 #### The schedule() operation
 
-schedule(thread, control_port, sensitivity)
+`schedule(thread, control_port, sensitivity)`
 
 Sensitivity levels:
  * SCHEDULE_ON_BLOCK  Wake the scheduler any time its client thread blocks.
