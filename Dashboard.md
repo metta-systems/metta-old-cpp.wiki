@@ -1,4 +1,4 @@
-This page gathers build and test information about various Metta and MettaNode components.
+This page gathers build and test information about various Metta and Uvvy components.
 
 Travis-CI
 =========
