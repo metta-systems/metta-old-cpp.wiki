@@ -13,23 +13,4 @@ Be free!
 
 ### News blurbs
 
-Source code has moved to [GitHub](http://github.com/atta-metta/metta). Now it's easier to clone code and request merges back.
-
 There's something being developed at PARC that pretty much looks like Mettā's assocfs: [Content-Centric Network](http://www.xconomy.com/san-francisco/2012/08/07/the-next-internet-inside-parcs-vision-of-content-centric-networking/?single_page=true).
-
-----
-
-### For developers
-
-Words of warning: It is in a very early stage of development, and not much is working yet.
-
-Please read and understand the [[Architecture]] description.
-
-### Sources
-
-[Grab latest sources](https://github.com/atta-metta/metta/blob/master/README.md)
-
-### Binaries
-
-
-[[ReleaseNotes]] - R925 released.
