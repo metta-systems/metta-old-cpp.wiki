@@ -50,11 +50,6 @@ design sketches made for 3 main resolutions:
   * 600x600 (or 800x600) representing medium-resolution mobile devices
   * 480x320 and 320x480 for low-resolution mobile devices in landscape and portrait orientations
 
-Berkus: концепты UI:
-  * http://metta.exquance.com/browser/docs/exocortex.txt
-  * http://metta.exquance.com/browser/docs/contacts_and_contexts.txt
-  * http://metta.exquance.com/browser/docs/login-screen.pdf
-
 Вот такая хренька должна быть доступна в UI для автоматизации задач, вместо cmdline:
   * [Lily Tutorial 1](http://www.vimeo.com/625084)
 
