@@ -91,3 +91,18 @@ ACM Transactions on Computer Systems, 10(1):53–79, February 1992.
 _David L. Tennenhouse._
 **Layered multiplexing considered harmful.**
 In Protocols for High Speed Networks, IBM Zurich Research Lab., May 1989. IFIP WG6.1/6.4 Workshop.
+
+### IPC
+
+_Clark, D. D._
+**The structuring of systems using upcalls.**
+In Proceedings of the 10th ACM Symposium on Operating Systems Principles (Orcas Is., Wash., Dec. l-4,1985), ACM, New York, 1985, pp. 171-180. **[Cla85.pdf]**
+
+_Tzou, S.-Y., & Anderson, D. P._
+**A performance evaluation of the DASH message-passing system.**
+Tech. Rep. UCB/CSD 88/452, Computer Science Division, Univ. of California, Berkeley, Oct. 1988.
+
+The DASH system ![18] eliminates an intermediate kernel copy by allocating messages out of a region specially mapped into both kernel and user domains.
+
+**[objix-oofs-p33-smolik.pdf]**
+[http://ieeexplore.ieee.org/iel2/936/7735/00324917.pdf Employing multiple inheritance in the OBJIX microkernel]
