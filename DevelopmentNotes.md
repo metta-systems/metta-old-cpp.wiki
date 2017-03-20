@@ -31,6 +31,10 @@ Drag app window and drop to other box in Network Neighborhood to run it's UI the
 Some ways to achieve userfriendly interface:
  * No text mode
  * Data persistence
- * Some navigational bits of Archie would be good to have from grounds up
+ * Rich, friendly UI. Some navigational bits of Archie would be good to have from grounds up
  * Component based architecture, allowing constructing system out of blocks by choosing the ones you like more.
    * even connecting applications that would otherwise be command line utilies, using a graphical connection tool similar to CLAM makes it possible to create sophisticated and more flexible than unixish one-input - one-output command chaining. (a small toolbox icon on the main desktop, which opens this "tasklet" manager with a prepopulated set of ready-to-go tasklets)
+
+---
+
+A stack-based allocator sounds like a memory-effective solution. See http://www.cs.hut.fi/~tvoipio/memtutor.html
