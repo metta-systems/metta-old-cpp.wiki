@@ -8,7 +8,6 @@ see spec of CORBA Component Model (as in M$ implementation, OSKit implementation
 
 ComponentConfigurator framework could be useful for hotswapping and distributing servers (and even the kernel itself).
 
-B. Gowing and V. Cahill, “Meta-Object Protocols for C++: The Iguana Approach,”  Proc. Reflection ‘96Apr. 1996, pp. 137–152.
 
  * Instead of simply "naming" server use a "trader". Naming server is able to locate service by name only, trader can do the same but can also support sets of arbitrary constraints, which is desired when creating configurable distributed systems. (@sa [ANSA trader constraint language](http://b23.ru/s5nb))
 

@@ -106,3 +106,9 @@ The DASH system ![18] eliminates an intermediate kernel copy by allocating messa
 
 **[objix-oofs-p33-smolik.pdf]**
 [http://ieeexplore.ieee.org/iel2/936/7735/00324917.pdf Employing multiple inheritance in the OBJIX microkernel]
+
+###
+
+_B. Gowing and V. Cahill_
+**Meta-Object Protocols for C++: The Iguana Approach,**
+Proc. Reflection ‘96Apr. 1996, pp. 137–152.
