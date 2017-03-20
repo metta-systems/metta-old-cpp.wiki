@@ -55,12 +55,6 @@ Berkus: концепты UI:
   * http://metta.exquance.com/browser/docs/contacts_and_contexts.txt
   * http://metta.exquance.com/browser/docs/login-screen.pdf
 
-top right corner: sync indicator
-  * when green, system is currently synced to disk and even if you forcedly power off it will recover to current state (persistent)
-  * when yellow, system is syncing to disk to a new snapshot. if power aborts during this operation system will resume to previous snapshot
-  * when amber, there are pending modifications not yet synced to the disk
-  * when red, system experienced a problem syncing to disk, only previous snapshot is available
-
 Вот такая хренька должна быть доступна в UI для автоматизации задач, вместо cmdline:
   * [Lily Tutorial 1](http://www.vimeo.com/625084)
 
